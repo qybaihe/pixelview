@@ -53,7 +53,8 @@ pixelview/
 └── scripts/
     ├── select_icons.py
     ├── copy_icons.py
-    └── build_icon_manifest.py
+    ├── build_icon_manifest.py
+    └── build_white_preview.py
 ```
 
 ## 快速开始
@@ -150,6 +151,8 @@ PixelView 不是把老游戏装饰贴到网页上，而是一套产品级像素�
 
 图标库包含 160 枚 512px 透明 PNG，覆盖 10 个语义分组：
 
+![PixelView 白底抠像图标预览](assets/pixel-icons/preview/pixel-icon-160-library-preview-white.png)
+
 - 核心状态
 - 导航控件
 - 方向动作
@@ -161,7 +164,7 @@ PixelView 不是把老游戏装饰贴到网页上，而是一套产品级像素�
 - 科技安全
 - 生活装饰
 
-你可以查看完整 Wiki：[assets/pixel-icons/wiki/icon-wiki.tsv](assets/pixel-icons/wiki/icon-wiki.tsv)，读取 JSON manifest：[assets/pixel-icons/wiki/icon-manifest.json](assets/pixel-icons/wiki/icon-manifest.json)，或者打开完整预览图：[assets/pixel-icons/preview/pixel-icon-160-library-preview.png](assets/pixel-icons/preview/pixel-icon-160-library-preview.png)。
+你可以查看完整 Wiki：[assets/pixel-icons/wiki/icon-wiki.tsv](assets/pixel-icons/wiki/icon-wiki.tsv)，读取 JSON manifest：[assets/pixel-icons/wiki/icon-manifest.json](assets/pixel-icons/wiki/icon-manifest.json)，或者打开白底抠像预览图：[assets/pixel-icons/preview/pixel-icon-160-library-preview-white.png](assets/pixel-icons/preview/pixel-icon-160-library-preview-white.png)。
 
 ## 推荐 Agent 工作流
 

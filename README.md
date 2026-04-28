@@ -53,7 +53,8 @@ pixelview/
 └── scripts/
     ├── select_icons.py
     ├── copy_icons.py
-    └── build_icon_manifest.py
+    ├── build_icon_manifest.py
+    └── build_white_preview.py
 ```
 
 ## Quick Start
@@ -150,6 +151,8 @@ Avoid:
 
 The icon library contains 160 transparent 512px PNGs across 10 semantic groups:
 
+![Pixel icons white-background preview](assets/pixel-icons/preview/pixel-icon-160-library-preview-white.png)
+
 - Core status
 - Navigation controls
 - Arrows actions
@@ -161,7 +164,7 @@ The icon library contains 160 transparent 512px PNGs across 10 semantic groups:
 - Tech security
 - Life decor lively
 
-Browse the full wiki at [assets/pixel-icons/wiki/icon-wiki.tsv](assets/pixel-icons/wiki/icon-wiki.tsv), inspect the JSON manifest at [assets/pixel-icons/wiki/icon-manifest.json](assets/pixel-icons/wiki/icon-manifest.json), or view the full preview at [assets/pixel-icons/preview/pixel-icon-160-library-preview.png](assets/pixel-icons/preview/pixel-icon-160-library-preview.png).
+Browse the full wiki at [assets/pixel-icons/wiki/icon-wiki.tsv](assets/pixel-icons/wiki/icon-wiki.tsv), inspect the JSON manifest at [assets/pixel-icons/wiki/icon-manifest.json](assets/pixel-icons/wiki/icon-manifest.json), or view the white-background cutout preview at [assets/pixel-icons/preview/pixel-icon-160-library-preview-white.png](assets/pixel-icons/preview/pixel-icon-160-library-preview-white.png).
 
 ## Recommended Workflow for Agents
 

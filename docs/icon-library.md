@@ -8,7 +8,8 @@ PixelView includes 160 transparent 512px PNG icons plus 10 original 4x4 green-sc
 - `assets/pixel-icons/sheets/`: original green-screen 4x4 sprite sheets.
 - `assets/pixel-icons/wiki/icon-wiki.tsv`: source metadata.
 - `assets/pixel-icons/wiki/icon-manifest.json`: JSON manifest generated from the Wiki.
-- `assets/pixel-icons/preview/pixel-icon-160-library-preview.png`: full preview.
+- `assets/pixel-icons/preview/pixel-icon-160-library-preview-white.png`: white-background cutout preview for presentation.
+- `assets/pixel-icons/preview/pixel-icon-160-library-preview.png`: original green-screen source preview.
 
 ## Semantic Groups
 

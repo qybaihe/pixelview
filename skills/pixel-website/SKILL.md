@@ -24,7 +24,8 @@ The skill includes `assets/pixel-icons/`, a 160-icon transparent PNG library wit
 
 - `assets/pixel-icons/icons/`: transparent 512px PNG icons.
 - `assets/pixel-icons/wiki/icon-wiki.tsv`: source-of-truth icon metadata.
-- `assets/pixel-icons/preview/pixel-icon-160-library-preview.png`: full visual preview.
+- `assets/pixel-icons/preview/pixel-icon-160-library-preview-white.png`: white-background cutout preview for presentation.
+- `assets/pixel-icons/preview/pixel-icon-160-library-preview.png`: original green-screen source preview.
 - `assets/pixel-icons/sheets/`: pure-green 4x4 source sheets.
 - `assets/pixel-icons/prompts/sheet-prompts.md`: generation prompts for the 10-sheet icon set.
 
