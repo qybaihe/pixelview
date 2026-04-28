@@ -1,0 +1,54 @@
+:root {
+  --pixel-bg: #f6f7fb;
+  --pixel-surface: #fff4cf;
+  --pixel-surface-cool: #d8f7ff;
+  --pixel-text: #15151a;
+  --pixel-muted: #5f6472;
+  --pixel-line: #15151a;
+  --pixel-shadow: #2b2b31;
+  --pixel-yellow: #ffd23f;
+  --pixel-pink: #ff4f9a;
+  --pixel-blue: #39b2ff;
+  --pixel-cyan: #3fe1e8;
+  --pixel-purple: #895bff;
+  --pixel-orange: #ff7436;
+  --pixel-red: #e73037;
+}
+
+.pixel-panel {
+  background: var(--pixel-surface);
+  border: 3px solid var(--pixel-line);
+  border-radius: 0;
+  box-shadow: 5px 5px 0 var(--pixel-shadow);
+}
+
+.pixel-button {
+  border: 3px solid var(--pixel-line);
+  border-radius: 0;
+  background: var(--pixel-yellow);
+  color: var(--pixel-text);
+  box-shadow: 3px 3px 0 var(--pixel-shadow);
+}
+
+.pixel-button:hover {
+  transform: translate(1px, 1px);
+  box-shadow: 2px 2px 0 var(--pixel-shadow);
+}
+
+.pixel-button:active {
+  transform: translate(3px, 3px);
+  box-shadow: none;
+}
+
+.pixel-icon,
+img[src*="pixel-icons"] {
+  image-rendering: pixelated;
+}
+
+.pixel-divider {
+  height: 12px;
+  background:
+    linear-gradient(90deg, var(--pixel-line) 0 12px, transparent 12px 24px),
+    linear-gradient(90deg, transparent 0 12px, var(--pixel-line) 12px 24px);
+  background-size: 24px 12px;
+}

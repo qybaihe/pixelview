@@ -1,0 +1,31 @@
+---
+description: Apply PixelView pixel-art website styling and bundled icons.
+globs:
+  - "**/*"
+alwaysApply: false
+---
+
+# PixelView
+
+When asked to make a website pixel, pixel-art, 8-bit, 16-bit, arcade, retro game UI, low-res, or sprite-based, preserve product logic and restyle the visual system using PixelView.
+
+Read:
+
+- `docs/design-system.md`
+- `docs/icon-library.md`
+- `assets/pixel-icons/wiki/icon-wiki.tsv`
+
+Use:
+
+```bash
+python scripts/select_icons.py --query "dashboard analytics chart" --limit 8
+python scripts/copy_icons.py --slugs dashboard chart-up database --out ./public/pixel-icons --manifest
+```
+
+Rules:
+
+- Use hard-edged surfaces, dark outlines, stepped shadows, saturated accents, and 8px grid rhythm.
+- Keep dense UI readable.
+- Use `image-rendering: pixelated` for copied icons.
+- Do not reference PixelView repository paths from runtime code; copy assets into the target project.
+- Avoid blurry pseudo-pixel art, unreadable bitmap body fonts, scanlines over text, and decorative game HUD clutter.

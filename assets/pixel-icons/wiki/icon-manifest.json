@@ -1,0 +1,1618 @@
+{
+  "name": "pixel-icons",
+  "count": 160,
+  "icons": [
+    {
+      "slug": "success-check",
+      "name": "成功勾",
+      "category": "核心状态",
+      "sheet": "01-core-status",
+      "slot": "1",
+      "description": "像素圆章里的一枚大勾",
+      "use_when": "完成、确认、成功反馈",
+      "icon_path": "icons/success-check.png"
+    },
+    {
+      "slug": "error-cross",
+      "name": "错误叉",
+      "category": "核心状态",
+      "sheet": "01-core-status",
+      "slot": "2",
+      "description": "像素圆章里的一枚粗叉",
+      "use_when": "失败、关闭、取消",
+      "icon_path": "icons/error-cross.png"
+    },
+    {
+      "slug": "warning-triangle",
+      "name": "警告三角",
+      "category": "核心状态",
+      "sheet": "01-core-status",
+      "slot": "3",
+      "description": "黄色像素警告三角和感叹号",
+      "use_when": "注意、风险、轻量警告",
+      "icon_path": "icons/warning-triangle.png"
+    },
+    {
+      "slug": "info-dot",
+      "name": "信息点",
+      "category": "核心状态",
+      "sheet": "01-core-status",
+      "slot": "4",
+      "description": "蓝色信息徽章和像素 i 标记",
+      "use_when": "提示、说明、辅助信息",
+      "icon_path": "icons/info-dot.png"
+    },
+    {
+      "slug": "plus-circle",
+      "name": "添加圆章",
+      "category": "核心状态",
+      "sheet": "01-core-status",
+      "slot": "5",
+      "description": "圆形加号徽章",
+      "use_when": "添加、新建、展开",
+      "icon_path": "icons/plus-circle.png"
+    },
+    {
+      "slug": "minus-circle",
+      "name": "减少圆章",
+      "category": "核心状态",
+      "sheet": "01-core-status",
+      "slot": "6",
+      "description": "圆形减号徽章",
+      "use_when": "减少、收起、移除",
+      "icon_path": "icons/minus-circle.png"
+    },
+    {
+      "slug": "question-help",
+      "name": "帮助问号",
+      "category": "核心状态",
+      "sheet": "01-core-status",
+      "slot": "7",
+      "description": "像素问号和圆点",
+      "use_when": "帮助、未知、解释入口",
+      "icon_path": "icons/question-help.png"
+    },
+    {
+      "slug": "sparkle-star",
+      "name": "闪光星",
+      "category": "核心状态",
+      "sheet": "01-core-status",
+      "slot": "8",
+      "description": "四角像素星和小火花",
+      "use_when": "亮点、新功能、精选",
+      "icon_path": "icons/sparkle-star.png"
+    },
+    {
+      "slug": "heart",
+      "name": "爱心",
+      "category": "核心状态",
+      "sheet": "01-core-status",
+      "slot": "9",
+      "description": "粗像素爱心",
+      "use_when": "喜欢、收藏、情绪",
+      "icon_path": "icons/heart.png"
+    },
+    {
+      "slug": "star-badge",
+      "name": "星徽章",
+      "category": "核心状态",
+      "sheet": "01-core-status",
+      "slot": "10",
+      "description": "奖章圆形内的像素星",
+      "use_when": "推荐、评分、精选",
+      "icon_path": "icons/star-badge.png"
+    },
+    {
+      "slug": "flame",
+      "name": "火焰",
+      "category": "核心状态",
+      "sheet": "01-core-status",
+      "slot": "11",
+      "description": "双色像素火焰",
+      "use_when": "热度、热门、能量",
+      "icon_path": "icons/flame.png"
+    },
+    {
+      "slug": "lightning",
+      "name": "闪电",
+      "category": "核心状态",
+      "sheet": "01-core-status",
+      "slot": "12",
+      "description": "粗像素闪电",
+      "use_when": "速度、快速操作、警示",
+      "icon_path": "icons/lightning.png"
+    },
+    {
+      "slug": "eye",
+      "name": "眼睛",
+      "category": "核心状态",
+      "sheet": "01-core-status",
+      "slot": "13",
+      "description": "像素眼形和瞳孔",
+      "use_when": "查看、预览、可见",
+      "icon_path": "icons/eye.png"
+    },
+    {
+      "slug": "hidden-eye",
+      "name": "隐藏眼睛",
+      "category": "核心状态",
+      "sheet": "01-core-status",
+      "slot": "14",
+      "description": "带斜杠的像素眼睛",
+      "use_when": "隐藏、不可见、隐私",
+      "icon_path": "icons/hidden-eye.png"
+    },
+    {
+      "slug": "empty-box",
+      "name": "空盒",
+      "category": "核心状态",
+      "sheet": "01-core-status",
+      "slot": "15",
+      "description": "打开的像素盒子和碎纸",
+      "use_when": "空状态、收纳、缺省",
+      "icon_path": "icons/empty-box.png"
+    },
+    {
+      "slug": "loading-swirl",
+      "name": "加载旋涡",
+      "category": "核心状态",
+      "sheet": "01-core-status",
+      "slot": "16",
+      "description": "环形像素旋转符号",
+      "use_when": "加载、处理中、等待",
+      "icon_path": "icons/loading-swirl.png"
+    },
+    {
+      "slug": "home",
+      "name": "首页",
+      "category": "导航控件",
+      "sheet": "02-navigation-controls",
+      "slot": "1",
+      "description": "像素小房子",
+      "use_when": "首页、返回主页、家庭入口",
+      "icon_path": "icons/home.png"
+    },
+    {
+      "slug": "menu-lines",
+      "name": "菜单",
+      "category": "导航控件",
+      "sheet": "02-navigation-controls",
+      "slot": "2",
+      "description": "三条彩色像素菜单线",
+      "use_when": "菜单、更多导航、侧边栏",
+      "icon_path": "icons/menu-lines.png"
+    },
+    {
+      "slug": "search",
+      "name": "搜索",
+      "category": "导航控件",
+      "sheet": "02-navigation-controls",
+      "slot": "3",
+      "description": "像素放大镜",
+      "use_when": "搜索、查找、筛选",
+      "icon_path": "icons/search.png"
+    },
+    {
+      "slug": "settings-gear",
+      "name": "设置齿轮",
+      "category": "导航控件",
+      "sheet": "02-navigation-controls",
+      "slot": "4",
+      "description": "粗像素齿轮和中心点",
+      "use_when": "设置、偏好、配置",
+      "icon_path": "icons/settings-gear.png"
+    },
+    {
+      "slug": "user-avatar",
+      "name": "用户头像",
+      "category": "导航控件",
+      "sheet": "02-navigation-controls",
+      "slot": "5",
+      "description": "像素头像徽章",
+      "use_when": "账户、个人资料、用户中心",
+      "icon_path": "icons/user-avatar.png"
+    },
+    {
+      "slug": "bell",
+      "name": "通知铃",
+      "category": "导航控件",
+      "sheet": "02-navigation-controls",
+      "slot": "6",
+      "description": "像素铃铛和铃舌",
+      "use_when": "通知、提醒、消息入口",
+      "icon_path": "icons/bell.png"
+    },
+    {
+      "slug": "bookmark",
+      "name": "书签",
+      "category": "导航控件",
+      "sheet": "02-navigation-controls",
+      "slot": "7",
+      "description": "折角像素书签",
+      "use_when": "收藏、保存、稍后查看",
+      "icon_path": "icons/bookmark.png"
+    },
+    {
+      "slug": "filter-funnel",
+      "name": "筛选漏斗",
+      "category": "导航控件",
+      "sheet": "02-navigation-controls",
+      "slot": "8",
+      "description": "漏斗和筛选点",
+      "use_when": "筛选、条件、排序前置",
+      "icon_path": "icons/filter-funnel.png"
+    },
+    {
+      "slug": "dashboard",
+      "name": "仪表盘",
+      "category": "导航控件",
+      "sheet": "02-navigation-controls",
+      "slot": "9",
+      "description": "窗口面板和色块",
+      "use_when": "总览、控制台、模块入口",
+      "icon_path": "icons/dashboard.png"
+    },
+    {
+      "slug": "grid",
+      "name": "网格",
+      "category": "导航控件",
+      "sheet": "02-navigation-controls",
+      "slot": "10",
+      "description": "四个应用像素方块",
+      "use_when": "应用网格、模块入口、分类视图",
+      "icon_path": "icons/grid.png"
+    },
+    {
+      "slug": "list",
+      "name": "列表",
+      "category": "导航控件",
+      "sheet": "02-navigation-controls",
+      "slot": "11",
+      "description": "三行带点列表",
+      "use_when": "列表、清单、目录",
+      "icon_path": "icons/list.png"
+    },
+    {
+      "slug": "tabs",
+      "name": "标签页",
+      "category": "导航控件",
+      "sheet": "02-navigation-controls",
+      "slot": "12",
+      "description": "两枚重叠页签",
+      "use_when": "标签页、分组切换",
+      "icon_path": "icons/tabs.png"
+    },
+    {
+      "slug": "sidebar",
+      "name": "侧栏",
+      "category": "导航控件",
+      "sheet": "02-navigation-controls",
+      "slot": "13",
+      "description": "窗口和左侧栏",
+      "use_when": "侧边栏、面板布局",
+      "icon_path": "icons/sidebar.png"
+    },
+    {
+      "slug": "cursor-click",
+      "name": "点击光标",
+      "category": "导航控件",
+      "sheet": "02-navigation-controls",
+      "slot": "14",
+      "description": "鼠标指针和点击火花",
+      "use_when": "点击、选择、交互",
+      "icon_path": "icons/cursor-click.png"
+    },
+    {
+      "slug": "sliders",
+      "name": "滑杆",
+      "category": "导航控件",
+      "sheet": "02-navigation-controls",
+      "slot": "15",
+      "description": "三条参数滑杆",
+      "use_when": "调节、筛选、参数设置",
+      "icon_path": "icons/sliders.png"
+    },
+    {
+      "slug": "expand",
+      "name": "展开",
+      "category": "导航控件",
+      "sheet": "02-navigation-controls",
+      "slot": "16",
+      "description": "四角扩展箭头",
+      "use_when": "放大、全屏、展开",
+      "icon_path": "icons/expand.png"
+    },
+    {
+      "slug": "arrow-up",
+      "name": "上箭头",
+      "category": "方向动作",
+      "sheet": "03-arrows-actions",
+      "slot": "1",
+      "description": "粗像素上箭头",
+      "use_when": "上传、上移、返回顶部",
+      "icon_path": "icons/arrow-up.png"
+    },
+    {
+      "slug": "arrow-down",
+      "name": "下箭头",
+      "category": "方向动作",
+      "sheet": "03-arrows-actions",
+      "slot": "2",
+      "description": "粗像素下箭头",
+      "use_when": "下载、展开、下移",
+      "icon_path": "icons/arrow-down.png"
+    },
+    {
+      "slug": "arrow-left",
+      "name": "左箭头",
+      "category": "方向动作",
+      "sheet": "03-arrows-actions",
+      "slot": "3",
+      "description": "粗像素左箭头",
+      "use_when": "返回、上一项、后退",
+      "icon_path": "icons/arrow-left.png"
+    },
+    {
+      "slug": "arrow-right",
+      "name": "右箭头",
+      "category": "方向动作",
+      "sheet": "03-arrows-actions",
+      "slot": "4",
+      "description": "粗像素右箭头",
+      "use_when": "前进、下一步、打开",
+      "icon_path": "icons/arrow-right.png"
+    },
+    {
+      "slug": "share",
+      "name": "分享",
+      "category": "方向动作",
+      "sheet": "03-arrows-actions",
+      "slot": "5",
+      "description": "小窗口飞出箭头",
+      "use_when": "分享、转发、外部打开",
+      "icon_path": "icons/share.png"
+    },
+    {
+      "slug": "refresh",
+      "name": "刷新",
+      "category": "方向动作",
+      "sheet": "03-arrows-actions",
+      "slot": "6",
+      "description": "双段循环箭头",
+      "use_when": "刷新、重试、重新加载",
+      "icon_path": "icons/refresh.png"
+    },
+    {
+      "slug": "undo",
+      "name": "撤销",
+      "category": "方向动作",
+      "sheet": "03-arrows-actions",
+      "slot": "7",
+      "description": "向左回转箭头",
+      "use_when": "撤销、回到上一步",
+      "icon_path": "icons/undo.png"
+    },
+    {
+      "slug": "redo",
+      "name": "重做",
+      "category": "方向动作",
+      "sheet": "03-arrows-actions",
+      "slot": "8",
+      "description": "向右回转箭头",
+      "use_when": "重做、恢复下一步",
+      "icon_path": "icons/redo.png"
+    },
+    {
+      "slug": "send",
+      "name": "发送",
+      "category": "方向动作",
+      "sheet": "03-arrows-actions",
+      "slot": "9",
+      "description": "像素纸飞机和尾迹",
+      "use_when": "发送、提交、投递",
+      "icon_path": "icons/send.png"
+    },
+    {
+      "slug": "swap",
+      "name": "交换",
+      "category": "方向动作",
+      "sheet": "03-arrows-actions",
+      "slot": "10",
+      "description": "上下双向交换箭头",
+      "use_when": "交换、切换、互换",
+      "icon_path": "icons/swap.png"
+    },
+    {
+      "slug": "drag",
+      "name": "拖拽",
+      "category": "方向动作",
+      "sheet": "03-arrows-actions",
+      "slot": "11",
+      "description": "六点拖拽柄和小手",
+      "use_when": "拖拽、排序、移动",
+      "icon_path": "icons/drag.png"
+    },
+    {
+      "slug": "external-link",
+      "name": "外链",
+      "category": "方向动作",
+      "sheet": "03-arrows-actions",
+      "slot": "12",
+      "description": "方框和右上箭头",
+      "use_when": "外部打开、跳转链接",
+      "icon_path": "icons/external-link.png"
+    },
+    {
+      "slug": "maximize",
+      "name": "最大化",
+      "category": "方向动作",
+      "sheet": "03-arrows-actions",
+      "slot": "13",
+      "description": "四角向外扩展框",
+      "use_when": "最大化、放大查看",
+      "icon_path": "icons/maximize.png"
+    },
+    {
+      "slug": "minimize",
+      "name": "最小化",
+      "category": "方向动作",
+      "sheet": "03-arrows-actions",
+      "slot": "14",
+      "description": "四角向内收缩框",
+      "use_when": "最小化、收起视图",
+      "icon_path": "icons/minimize.png"
+    },
+    {
+      "slug": "sort",
+      "name": "排序",
+      "category": "方向动作",
+      "sheet": "03-arrows-actions",
+      "slot": "15",
+      "description": "上下箭头和短横线",
+      "use_when": "排序、升降序、排列",
+      "icon_path": "icons/sort.png"
+    },
+    {
+      "slug": "shuffle",
+      "name": "随机",
+      "category": "方向动作",
+      "sheet": "03-arrows-actions",
+      "slot": "16",
+      "description": "交叉箭头和端点",
+      "use_when": "随机、混排、重组",
+      "icon_path": "icons/shuffle.png"
+    },
+    {
+      "slug": "document",
+      "name": "文档",
+      "category": "内容文件",
+      "sheet": "04-content-files",
+      "slot": "1",
+      "description": "折角像素纸张",
+      "use_when": "文档、文章、说明页",
+      "icon_path": "icons/document.png"
+    },
+    {
+      "slug": "folder",
+      "name": "文件夹",
+      "category": "内容文件",
+      "sheet": "04-content-files",
+      "slot": "2",
+      "description": "带标签的像素文件夹",
+      "use_when": "文件夹、分类、项目集合",
+      "icon_path": "icons/folder.png"
+    },
+    {
+      "slug": "note",
+      "name": "便签",
+      "category": "内容文件",
+      "sheet": "04-content-files",
+      "slot": "3",
+      "description": "图钉固定的便签",
+      "use_when": "笔记、备忘、临时内容",
+      "icon_path": "icons/note.png"
+    },
+    {
+      "slug": "calendar",
+      "name": "日历",
+      "category": "内容文件",
+      "sheet": "04-content-files",
+      "slot": "4",
+      "description": "日期点阵日历卡",
+      "use_when": "日期、日程、计划",
+      "icon_path": "icons/calendar.png"
+    },
+    {
+      "slug": "clipboard",
+      "name": "剪贴板",
+      "category": "内容文件",
+      "sheet": "04-content-files",
+      "slot": "5",
+      "description": "夹板和勾选项",
+      "use_when": "审核、清单、表单结果",
+      "icon_path": "icons/clipboard.png"
+    },
+    {
+      "slug": "tag",
+      "name": "标签",
+      "category": "内容文件",
+      "sheet": "04-content-files",
+      "slot": "6",
+      "description": "吊牌和圆孔",
+      "use_when": "标签、分类、价格、标记",
+      "icon_path": "icons/tag.png"
+    },
+    {
+      "slug": "trash",
+      "name": "垃圾桶",
+      "category": "内容文件",
+      "sheet": "04-content-files",
+      "slot": "7",
+      "description": "垃圾桶和碎片",
+      "use_when": "删除、清空、移除",
+      "icon_path": "icons/trash.png"
+    },
+    {
+      "slug": "archive-box",
+      "name": "归档盒",
+      "category": "内容文件",
+      "sheet": "04-content-files",
+      "slot": "8",
+      "description": "收纳盒和纸张",
+      "use_when": "归档、收纳、历史内容",
+      "icon_path": "icons/archive-box.png"
+    },
+    {
+      "slug": "book",
+      "name": "书本",
+      "category": "内容文件",
+      "sheet": "04-content-files",
+      "slot": "9",
+      "description": "封面和书脊",
+      "use_when": "阅读、教程、资料",
+      "icon_path": "icons/book.png"
+    },
+    {
+      "slug": "newspaper",
+      "name": "报纸",
+      "category": "内容文件",
+      "sheet": "04-content-files",
+      "slot": "10",
+      "description": "折叠报纸和无字横线",
+      "use_when": "新闻、公告、文章列表",
+      "icon_path": "icons/newspaper.png"
+    },
+    {
+      "slug": "receipt",
+      "name": "小票",
+      "category": "内容文件",
+      "sheet": "04-content-files",
+      "slot": "11",
+      "description": "撕边小票和短横线",
+      "use_when": "账单、回执、总结",
+      "icon_path": "icons/receipt.png"
+    },
+    {
+      "slug": "certificate",
+      "name": "证书",
+      "category": "内容文件",
+      "sheet": "04-content-files",
+      "slot": "12",
+      "description": "证书纸张和印章",
+      "use_when": "证明、认证、证书",
+      "icon_path": "icons/certificate.png"
+    },
+    {
+      "slug": "copy",
+      "name": "复制",
+      "category": "内容文件",
+      "sheet": "04-content-files",
+      "slot": "13",
+      "description": "两张重叠卡片",
+      "use_when": "复制、克隆、重复",
+      "icon_path": "icons/copy.png"
+    },
+    {
+      "slug": "attachment",
+      "name": "附件",
+      "category": "内容文件",
+      "sheet": "04-content-files",
+      "slot": "14",
+      "description": "回形针和纸张",
+      "use_when": "附件、附加文件、上传材料",
+      "icon_path": "icons/attachment.png"
+    },
+    {
+      "slug": "download-file",
+      "name": "下载文件",
+      "category": "内容文件",
+      "sheet": "04-content-files",
+      "slot": "15",
+      "description": "文档和向下箭头",
+      "use_when": "文件下载、导出",
+      "icon_path": "icons/download-file.png"
+    },
+    {
+      "slug": "upload-file",
+      "name": "上传文件",
+      "category": "内容文件",
+      "sheet": "04-content-files",
+      "slot": "16",
+      "description": "文档和向上箭头",
+      "use_when": "文件上传、导入",
+      "icon_path": "icons/upload-file.png"
+    },
+    {
+      "slug": "image-frame",
+      "name": "图片框",
+      "category": "媒体创作",
+      "sheet": "05-media-creative",
+      "slot": "1",
+      "description": "风景图片框",
+      "use_when": "图片、封面、视觉内容",
+      "icon_path": "icons/image-frame.png"
+    },
+    {
+      "slug": "play",
+      "name": "播放",
+      "category": "媒体创作",
+      "sheet": "05-media-creative",
+      "slot": "2",
+      "description": "圆形播放按钮",
+      "use_when": "播放、视频、预览",
+      "icon_path": "icons/play.png"
+    },
+    {
+      "slug": "pause",
+      "name": "暂停",
+      "category": "媒体创作",
+      "sheet": "05-media-creative",
+      "slot": "3",
+      "description": "圆形暂停按钮",
+      "use_when": "暂停、暂缓播放",
+      "icon_path": "icons/pause.png"
+    },
+    {
+      "slug": "camera",
+      "name": "相机",
+      "category": "媒体创作",
+      "sheet": "05-media-creative",
+      "slot": "4",
+      "description": "紧凑相机和镜头",
+      "use_when": "拍照、截图、拍摄",
+      "icon_path": "icons/camera.png"
+    },
+    {
+      "slug": "microphone",
+      "name": "麦克风",
+      "category": "媒体创作",
+      "sheet": "05-media-creative",
+      "slot": "5",
+      "description": "麦克风和声波",
+      "use_when": "录音、语音、播客",
+      "icon_path": "icons/microphone.png"
+    },
+    {
+      "slug": "music-note",
+      "name": "音符",
+      "category": "媒体创作",
+      "sheet": "05-media-creative",
+      "slot": "6",
+      "description": "像素音乐符号",
+      "use_when": "音乐、音频、节奏",
+      "icon_path": "icons/music-note.png"
+    },
+    {
+      "slug": "palette",
+      "name": "调色盘",
+      "category": "媒体创作",
+      "sheet": "05-media-creative",
+      "slot": "7",
+      "description": "调色盘和彩色颜料点",
+      "use_when": "设计、配色、创意",
+      "icon_path": "icons/palette.png"
+    },
+    {
+      "slug": "magic-wand",
+      "name": "魔法棒",
+      "category": "媒体创作",
+      "sheet": "05-media-creative",
+      "slot": "8",
+      "description": "魔法棒和星点",
+      "use_when": "AI 美化、自动生成、增强",
+      "icon_path": "icons/magic-wand.png"
+    },
+    {
+      "slug": "brush",
+      "name": "画笔",
+      "category": "媒体创作",
+      "sheet": "05-media-creative",
+      "slot": "9",
+      "description": "斜向画笔和笔触",
+      "use_when": "绘画、编辑、创作",
+      "icon_path": "icons/brush.png"
+    },
+    {
+      "slug": "crop",
+      "name": "裁剪",
+      "category": "媒体创作",
+      "sheet": "05-media-creative",
+      "slot": "10",
+      "description": "裁剪四角框",
+      "use_when": "裁剪、构图、图片编辑",
+      "icon_path": "icons/crop.png"
+    },
+    {
+      "slug": "layers",
+      "name": "图层",
+      "category": "媒体创作",
+      "sheet": "05-media-creative",
+      "slot": "11",
+      "description": "三张叠放色片",
+      "use_when": "图层、叠加、组合",
+      "icon_path": "icons/layers.png"
+    },
+    {
+      "slug": "volume",
+      "name": "音量",
+      "category": "媒体创作",
+      "sheet": "05-media-creative",
+      "slot": "12",
+      "description": "喇叭和声波",
+      "use_when": "音量、声音、播放设置",
+      "icon_path": "icons/volume.png"
+    },
+    {
+      "slug": "headphones",
+      "name": "耳机",
+      "category": "媒体创作",
+      "sheet": "05-media-creative",
+      "slot": "13",
+      "description": "头戴式耳机",
+      "use_when": "听音、音频、沉浸",
+      "icon_path": "icons/headphones.png"
+    },
+    {
+      "slug": "record",
+      "name": "录制",
+      "category": "媒体创作",
+      "sheet": "05-media-creative",
+      "slot": "14",
+      "description": "录制红点和外环",
+      "use_when": "录制、开始采集",
+      "icon_path": "icons/record.png"
+    },
+    {
+      "slug": "stop",
+      "name": "停止",
+      "category": "媒体创作",
+      "sheet": "05-media-creative",
+      "slot": "15",
+      "description": "方形停止按钮",
+      "use_when": "停止、终止播放",
+      "icon_path": "icons/stop.png"
+    },
+    {
+      "slug": "sparkle-edit",
+      "name": "美化",
+      "category": "媒体创作",
+      "sheet": "05-media-creative",
+      "slot": "16",
+      "description": "画笔和闪光组合",
+      "use_when": "美化、增强、特效",
+      "icon_path": "icons/sparkle-edit.png"
+    },
+    {
+      "slug": "chat",
+      "name": "聊天",
+      "category": "沟通社交",
+      "sheet": "06-communication-social",
+      "slot": "1",
+      "description": "像素聊天气泡",
+      "use_when": "消息、聊天、评论",
+      "icon_path": "icons/chat.png"
+    },
+    {
+      "slug": "mail",
+      "name": "邮件",
+      "category": "沟通社交",
+      "sheet": "06-communication-social",
+      "slot": "2",
+      "description": "信封和封口",
+      "use_when": "邮件、通知、联系",
+      "icon_path": "icons/mail.png"
+    },
+    {
+      "slug": "phone",
+      "name": "电话",
+      "category": "沟通社交",
+      "sheet": "06-communication-social",
+      "slot": "3",
+      "description": "听筒和信号弧",
+      "use_when": "通话、联系、客服",
+      "icon_path": "icons/phone.png"
+    },
+    {
+      "slug": "team",
+      "name": "团队",
+      "category": "沟通社交",
+      "sheet": "06-communication-social",
+      "slot": "4",
+      "description": "三人头像组",
+      "use_when": "团队、成员、群组",
+      "icon_path": "icons/team.png"
+    },
+    {
+      "slug": "handshake",
+      "name": "握手",
+      "category": "沟通社交",
+      "sheet": "06-communication-social",
+      "slot": "5",
+      "description": "两只简化手相接",
+      "use_when": "合作、达成、伙伴",
+      "icon_path": "icons/handshake.png"
+    },
+    {
+      "slug": "megaphone",
+      "name": "喇叭",
+      "category": "沟通社交",
+      "sheet": "06-communication-social",
+      "slot": "6",
+      "description": "公告喇叭和声波",
+      "use_when": "公告、推广、广播",
+      "icon_path": "icons/megaphone.png"
+    },
+    {
+      "slug": "comment",
+      "name": "评论",
+      "category": "沟通社交",
+      "sheet": "06-communication-social",
+      "slot": "7",
+      "description": "矩形评论框",
+      "use_when": "评论、反馈、回复",
+      "icon_path": "icons/comment.png"
+    },
+    {
+      "slug": "link",
+      "name": "链接",
+      "category": "沟通社交",
+      "sheet": "06-communication-social",
+      "slot": "8",
+      "description": "两枚链环",
+      "use_when": "链接、关联、复制链接",
+      "icon_path": "icons/link.png"
+    },
+    {
+      "slug": "video-call",
+      "name": "视频通话",
+      "category": "沟通社交",
+      "sheet": "06-communication-social",
+      "slot": "9",
+      "description": "视频窗口和摄像头",
+      "use_when": "视频会议、通话",
+      "icon_path": "icons/video-call.png"
+    },
+    {
+      "slug": "user-add",
+      "name": "添加用户",
+      "category": "沟通社交",
+      "sheet": "06-communication-social",
+      "slot": "10",
+      "description": "头像和加号徽章",
+      "use_when": "邀请、添加成员",
+      "icon_path": "icons/user-add.png"
+    },
+    {
+      "slug": "user-check",
+      "name": "用户确认",
+      "category": "沟通社交",
+      "sheet": "06-communication-social",
+      "slot": "11",
+      "description": "头像和勾选徽章",
+      "use_when": "已加入、已验证成员",
+      "icon_path": "icons/user-check.png"
+    },
+    {
+      "slug": "at-sign",
+      "name": "At 符号",
+      "category": "沟通社交",
+      "sheet": "06-communication-social",
+      "slot": "12",
+      "description": "像素 @ 标记",
+      "use_when": "提及、账号、邮箱",
+      "icon_path": "icons/at-sign.png"
+    },
+    {
+      "slug": "hashtag",
+      "name": "话题井号",
+      "category": "沟通社交",
+      "sheet": "06-communication-social",
+      "slot": "13",
+      "description": "粗像素井号",
+      "use_when": "话题、标签、讨论",
+      "icon_path": "icons/hashtag.png"
+    },
+    {
+      "slug": "support",
+      "name": "客服",
+      "category": "沟通社交",
+      "sheet": "06-communication-social",
+      "slot": "14",
+      "description": "耳机头像",
+      "use_when": "客服、帮助、支持",
+      "icon_path": "icons/support.png"
+    },
+    {
+      "slug": "broadcast",
+      "name": "广播",
+      "category": "沟通社交",
+      "sheet": "06-communication-social",
+      "slot": "15",
+      "description": "中心点和扩散波纹",
+      "use_when": "广播、扩散、同步通知",
+      "icon_path": "icons/broadcast.png"
+    },
+    {
+      "slug": "community",
+      "name": "社区",
+      "category": "沟通社交",
+      "sheet": "06-communication-social",
+      "slot": "16",
+      "description": "多气泡环绕",
+      "use_when": "社区、讨论区、群体",
+      "icon_path": "icons/community.png"
+    },
+    {
+      "slug": "cart",
+      "name": "购物车",
+      "category": "商业数据",
+      "sheet": "07-commerce-data",
+      "slot": "1",
+      "description": "购物车和货物",
+      "use_when": "购买、购物车、商品选择",
+      "icon_path": "icons/cart.png"
+    },
+    {
+      "slug": "credit-card",
+      "name": "银行卡",
+      "category": "商业数据",
+      "sheet": "07-commerce-data",
+      "slot": "2",
+      "description": "支付卡和芯片",
+      "use_when": "支付、账单、卡片",
+      "icon_path": "icons/credit-card.png"
+    },
+    {
+      "slug": "gift",
+      "name": "礼物",
+      "category": "商业数据",
+      "sheet": "07-commerce-data",
+      "slot": "3",
+      "description": "礼盒和丝带",
+      "use_when": "奖励、礼包、福利",
+      "icon_path": "icons/gift.png"
+    },
+    {
+      "slug": "ticket",
+      "name": "票券",
+      "category": "商业数据",
+      "sheet": "07-commerce-data",
+      "slot": "4",
+      "description": "带孔票券",
+      "use_when": "门票、优惠券、凭证",
+      "icon_path": "icons/ticket.png"
+    },
+    {
+      "slug": "badge",
+      "name": "奖章",
+      "category": "商业数据",
+      "sheet": "07-commerce-data",
+      "slot": "5",
+      "description": "奖牌和星心",
+      "use_when": "成就、等级、认证",
+      "icon_path": "icons/badge.png"
+    },
+    {
+      "slug": "chart-up",
+      "name": "上升图表",
+      "category": "商业数据",
+      "sheet": "07-commerce-data",
+      "slot": "6",
+      "description": "柱状图和上升线",
+      "use_when": "数据、趋势、分析",
+      "icon_path": "icons/chart-up.png"
+    },
+    {
+      "slug": "target",
+      "name": "目标",
+      "category": "商业数据",
+      "sheet": "07-commerce-data",
+      "slot": "7",
+      "description": "靶心和箭头",
+      "use_when": "目标、定位、命中",
+      "icon_path": "icons/target.png"
+    },
+    {
+      "slug": "flag",
+      "name": "旗帜",
+      "category": "商业数据",
+      "sheet": "07-commerce-data",
+      "slot": "8",
+      "description": "里程碑小旗",
+      "use_when": "里程碑、标记、目标点",
+      "icon_path": "icons/flag.png"
+    },
+    {
+      "slug": "wallet",
+      "name": "钱包",
+      "category": "商业数据",
+      "sheet": "07-commerce-data",
+      "slot": "9",
+      "description": "钱包和露出卡片",
+      "use_when": "钱包、余额、支付方式",
+      "icon_path": "icons/wallet.png"
+    },
+    {
+      "slug": "coin",
+      "name": "金币",
+      "category": "商业数据",
+      "sheet": "07-commerce-data",
+      "slot": "10",
+      "description": "带星标的硬币",
+      "use_when": "积分、金币、收益",
+      "icon_path": "icons/coin.png"
+    },
+    {
+      "slug": "bag",
+      "name": "购物袋",
+      "category": "商业数据",
+      "sheet": "07-commerce-data",
+      "slot": "11",
+      "description": "购物袋和提手",
+      "use_when": "商品、购物、订单",
+      "icon_path": "icons/bag.png"
+    },
+    {
+      "slug": "discount",
+      "name": "折扣",
+      "category": "商业数据",
+      "sheet": "07-commerce-data",
+      "slot": "12",
+      "description": "百分号和吊牌",
+      "use_when": "折扣、优惠、促销",
+      "icon_path": "icons/discount.png"
+    },
+    {
+      "slug": "package-box",
+      "name": "包裹",
+      "category": "商业数据",
+      "sheet": "07-commerce-data",
+      "slot": "13",
+      "description": "胶带纸箱",
+      "use_when": "包裹、库存、发货",
+      "icon_path": "icons/package-box.png"
+    },
+    {
+      "slug": "truck",
+      "name": "货车",
+      "category": "商业数据",
+      "sheet": "07-commerce-data",
+      "slot": "14",
+      "description": "配送货车",
+      "use_when": "配送、物流、运输",
+      "icon_path": "icons/truck.png"
+    },
+    {
+      "slug": "diamond",
+      "name": "钻石",
+      "category": "商业数据",
+      "sheet": "07-commerce-data",
+      "slot": "15",
+      "description": "几何像素钻石",
+      "use_when": "高级、会员、价值",
+      "icon_path": "icons/diamond.png"
+    },
+    {
+      "slug": "storefront",
+      "name": "店铺",
+      "category": "商业数据",
+      "sheet": "07-commerce-data",
+      "slot": "16",
+      "description": "小店门头和遮阳棚",
+      "use_when": "商店、门店、商城",
+      "icon_path": "icons/storefront.png"
+    },
+    {
+      "slug": "clock",
+      "name": "时钟",
+      "category": "时间地点",
+      "sheet": "08-time-place",
+      "slot": "1",
+      "description": "圆形钟表和指针",
+      "use_when": "时间、提醒、截止",
+      "icon_path": "icons/clock.png"
+    },
+    {
+      "slug": "hourglass",
+      "name": "沙漏",
+      "category": "时间地点",
+      "sheet": "08-time-place",
+      "slot": "2",
+      "description": "沙漏和沙粒",
+      "use_when": "等待、倒计时、耗时",
+      "icon_path": "icons/hourglass.png"
+    },
+    {
+      "slug": "map-pin",
+      "name": "定位针",
+      "category": "时间地点",
+      "sheet": "08-time-place",
+      "slot": "3",
+      "description": "定位针和内点",
+      "use_when": "地点、位置、附近",
+      "icon_path": "icons/map-pin.png"
+    },
+    {
+      "slug": "map",
+      "name": "地图",
+      "category": "时间地点",
+      "sheet": "08-time-place",
+      "slot": "4",
+      "description": "折叠地图和路线",
+      "use_when": "地图、路线、旅程",
+      "icon_path": "icons/map.png"
+    },
+    {
+      "slug": "compass",
+      "name": "指南针",
+      "category": "时间地点",
+      "sheet": "08-time-place",
+      "slot": "5",
+      "description": "指南针和尖针",
+      "use_when": "探索、方向、导航",
+      "icon_path": "icons/compass.png"
+    },
+    {
+      "slug": "globe",
+      "name": "地球",
+      "category": "时间地点",
+      "sheet": "08-time-place",
+      "slot": "6",
+      "description": "地球和经纬线",
+      "use_when": "全球、多语言、公开范围",
+      "icon_path": "icons/globe.png"
+    },
+    {
+      "slug": "rocket",
+      "name": "火箭",
+      "category": "时间地点",
+      "sheet": "08-time-place",
+      "slot": "7",
+      "description": "火箭和尾焰",
+      "use_when": "启动、发布、加速",
+      "icon_path": "icons/rocket.png"
+    },
+    {
+      "slug": "route-path",
+      "name": "路线",
+      "category": "时间地点",
+      "sheet": "08-time-place",
+      "slot": "8",
+      "description": "两点之间的曲线路线",
+      "use_when": "路径、流程、步骤",
+      "icon_path": "icons/route-path.png"
+    },
+    {
+      "slug": "timer",
+      "name": "计时器",
+      "category": "时间地点",
+      "sheet": "08-time-place",
+      "slot": "9",
+      "description": "秒表和顶部按钮",
+      "use_when": "计时、倒计时、限时",
+      "icon_path": "icons/timer.png"
+    },
+    {
+      "slug": "calendar-clock",
+      "name": "日历时钟",
+      "category": "时间地点",
+      "sheet": "08-time-place",
+      "slot": "10",
+      "description": "日历和小钟组合",
+      "use_when": "预约、日程提醒",
+      "icon_path": "icons/calendar-clock.png"
+    },
+    {
+      "slug": "building",
+      "name": "建筑",
+      "category": "时间地点",
+      "sheet": "08-time-place",
+      "slot": "11",
+      "description": "城市楼房和窗格",
+      "use_when": "城市、办公、地点",
+      "icon_path": "icons/building.png"
+    },
+    {
+      "slug": "car",
+      "name": "汽车",
+      "category": "时间地点",
+      "sheet": "08-time-place",
+      "slot": "12",
+      "description": "小汽车和轮子",
+      "use_when": "出行、交通、路线",
+      "icon_path": "icons/car.png"
+    },
+    {
+      "slug": "train",
+      "name": "列车",
+      "category": "时间地点",
+      "sheet": "08-time-place",
+      "slot": "13",
+      "description": "列车正面和轨道",
+      "use_when": "通勤、交通、旅程",
+      "icon_path": "icons/train.png"
+    },
+    {
+      "slug": "location-target",
+      "name": "定位靶心",
+      "category": "时间地点",
+      "sheet": "08-time-place",
+      "slot": "14",
+      "description": "靶心和定位点组合",
+      "use_when": "精准定位、附近搜索",
+      "icon_path": "icons/location-target.png"
+    },
+    {
+      "slug": "flag-pin",
+      "name": "旗帜定位",
+      "category": "时间地点",
+      "sheet": "08-time-place",
+      "slot": "15",
+      "description": "定位针里的旗帜",
+      "use_when": "目的地、打卡点",
+      "icon_path": "icons/flag-pin.png"
+    },
+    {
+      "slug": "signpost",
+      "name": "路牌",
+      "category": "时间地点",
+      "sheet": "08-time-place",
+      "slot": "16",
+      "description": "双向指示路牌",
+      "use_when": "指引、导航、选择方向",
+      "icon_path": "icons/signpost.png"
+    },
+    {
+      "slug": "terminal",
+      "name": "终端",
+      "category": "科技安全",
+      "sheet": "09-tech-security",
+      "slot": "1",
+      "description": "命令窗口和提示块",
+      "use_when": "命令、工具、开发入口",
+      "icon_path": "icons/terminal.png"
+    },
+    {
+      "slug": "code",
+      "name": "代码",
+      "category": "科技安全",
+      "sheet": "09-tech-security",
+      "slot": "2",
+      "description": "尖括号和点",
+      "use_when": "代码、脚本、技术内容",
+      "icon_path": "icons/code.png"
+    },
+    {
+      "slug": "database",
+      "name": "数据库",
+      "category": "科技安全",
+      "sheet": "09-tech-security",
+      "slot": "3",
+      "description": "堆叠数据库圆柱",
+      "use_when": "数据、存储、表格",
+      "icon_path": "icons/database.png"
+    },
+    {
+      "slug": "cloud",
+      "name": "云",
+      "category": "科技安全",
+      "sheet": "09-tech-security",
+      "slot": "4",
+      "description": "云朵和同步点",
+      "use_when": "云端、同步、在线",
+      "icon_path": "icons/cloud.png"
+    },
+    {
+      "slug": "wifi",
+      "name": "无线",
+      "category": "科技安全",
+      "sheet": "09-tech-security",
+      "slot": "5",
+      "description": "无线弧线和中心点",
+      "use_when": "联网、连接、信号",
+      "icon_path": "icons/wifi.png"
+    },
+    {
+      "slug": "lock",
+      "name": "锁",
+      "category": "科技安全",
+      "sheet": "09-tech-security",
+      "slot": "6",
+      "description": "挂锁和锁孔",
+      "use_when": "安全、隐私、锁定",
+      "icon_path": "icons/lock.png"
+    },
+    {
+      "slug": "shield-check",
+      "name": "盾牌勾",
+      "category": "科技安全",
+      "sheet": "09-tech-security",
+      "slot": "7",
+      "description": "盾牌和勾选",
+      "use_when": "保护、安全、可信",
+      "icon_path": "icons/shield-check.png"
+    },
+    {
+      "slug": "chip",
+      "name": "芯片",
+      "category": "科技安全",
+      "sheet": "09-tech-security",
+      "slot": "8",
+      "description": "芯片和引脚",
+      "use_when": "芯片、算力、设备",
+      "icon_path": "icons/chip.png"
+    },
+    {
+      "slug": "server",
+      "name": "服务器",
+      "category": "科技安全",
+      "sheet": "09-tech-security",
+      "slot": "9",
+      "description": "两层服务器和灯点",
+      "use_when": "服务器、后端、托管",
+      "icon_path": "icons/server.png"
+    },
+    {
+      "slug": "robot",
+      "name": "机器人",
+      "category": "科技安全",
+      "sheet": "09-tech-security",
+      "slot": "10",
+      "description": "友好的机器人头",
+      "use_when": "自动化、AI、机器人",
+      "icon_path": "icons/robot.png"
+    },
+    {
+      "slug": "key",
+      "name": "钥匙",
+      "category": "科技安全",
+      "sheet": "09-tech-security",
+      "slot": "11",
+      "description": "圆头钥匙",
+      "use_when": "密钥、权限、解锁",
+      "icon_path": "icons/key.png"
+    },
+    {
+      "slug": "fingerprint",
+      "name": "指纹",
+      "category": "科技安全",
+      "sheet": "09-tech-security",
+      "slot": "12",
+      "description": "多段指纹弧线",
+      "use_when": "身份、生物识别、认证",
+      "icon_path": "icons/fingerprint.png"
+    },
+    {
+      "slug": "mobile",
+      "name": "手机",
+      "category": "科技安全",
+      "sheet": "09-tech-security",
+      "slot": "13",
+      "description": "智能手机空屏",
+      "use_when": "移动端、手机、App",
+      "icon_path": "icons/mobile.png"
+    },
+    {
+      "slug": "desktop",
+      "name": "桌面端",
+      "category": "科技安全",
+      "sheet": "09-tech-security",
+      "slot": "14",
+      "description": "显示器和短支架",
+      "use_when": "桌面、后台、大屏",
+      "icon_path": "icons/desktop.png"
+    },
+    {
+      "slug": "encrypted-file",
+      "name": "加密文件",
+      "category": "科技安全",
+      "sheet": "09-tech-security",
+      "slot": "15",
+      "description": "文档和锁徽章",
+      "use_when": "加密内容、私密文件",
+      "icon_path": "icons/encrypted-file.png"
+    },
+    {
+      "slug": "backup-vault",
+      "name": "备份保险箱",
+      "category": "科技安全",
+      "sheet": "09-tech-security",
+      "slot": "16",
+      "description": "保险箱和文件层",
+      "use_when": "备份、恢复、安全存储",
+      "icon_path": "icons/backup-vault.png"
+    },
+    {
+      "slug": "coffee-cup",
+      "name": "咖啡杯",
+      "category": "生活装饰",
+      "sheet": "10-life-decor-lively",
+      "slot": "1",
+      "description": "外带咖啡和蒸汽",
+      "use_when": "休息、日常、轻松场景",
+      "icon_path": "icons/coffee-cup.png"
+    },
+    {
+      "slug": "bowl",
+      "name": "碗",
+      "category": "生活装饰",
+      "sheet": "10-life-decor-lively",
+      "slot": "2",
+      "description": "小碗和筷状短线",
+      "use_when": "餐饮、补给、生活场景",
+      "icon_path": "icons/bowl.png"
+    },
+    {
+      "slug": "apple",
+      "name": "苹果",
+      "category": "生活装饰",
+      "sheet": "10-life-decor-lively",
+      "slot": "3",
+      "description": "苹果和叶片",
+      "use_when": "健康、饮食、新鲜",
+      "icon_path": "icons/apple.png"
+    },
+    {
+      "slug": "pill",
+      "name": "胶囊",
+      "category": "生活装饰",
+      "sheet": "10-life-decor-lively",
+      "slot": "4",
+      "description": "两颗像素药丸",
+      "use_when": "健康、药品、恢复",
+      "icon_path": "icons/pill.png"
+    },
+    {
+      "slug": "first-aid",
+      "name": "急救箱",
+      "category": "生活装饰",
+      "sheet": "10-life-decor-lively",
+      "slot": "5",
+      "description": "急救箱和十字",
+      "use_when": "急救、帮助、健康",
+      "icon_path": "icons/first-aid.png"
+    },
+    {
+      "slug": "plant-pot",
+      "name": "盆栽",
+      "category": "生活装饰",
+      "sheet": "10-life-decor-lively",
+      "slot": "6",
+      "description": "小盆栽和叶子",
+      "use_when": "成长、自然、照料",
+      "icon_path": "icons/plant-pot.png"
+    },
+    {
+      "slug": "leaf",
+      "name": "叶子",
+      "category": "生活装饰",
+      "sheet": "10-life-decor-lively",
+      "slot": "7",
+      "description": "单片叶子和叶脉",
+      "use_when": "自然、环保、轻盈",
+      "icon_path": "icons/leaf.png"
+    },
+    {
+      "slug": "mountain",
+      "name": "山",
+      "category": "生活装饰",
+      "sheet": "10-life-decor-lively",
+      "slot": "8",
+      "description": "双层像素山形",
+      "use_when": "户外、探索、远方",
+      "icon_path": "icons/mountain.png"
+    },
+    {
+      "slug": "wave",
+      "name": "波浪",
+      "category": "生活装饰",
+      "sheet": "10-life-decor-lively",
+      "slot": "9",
+      "description": "波浪和水滴",
+      "use_when": "流动、柔和、装饰",
+      "icon_path": "icons/wave.png"
+    },
+    {
+      "slug": "flower",
+      "name": "花",
+      "category": "生活装饰",
+      "sheet": "10-life-decor-lively",
+      "slot": "10",
+      "description": "五瓣像素花",
+      "use_when": "美好、装饰、生命力",
+      "icon_path": "icons/flower.png"
+    },
+    {
+      "slug": "ribbon",
+      "name": "丝带",
+      "category": "生活装饰",
+      "sheet": "10-life-decor-lively",
+      "slot": "11",
+      "description": "飘带形状",
+      "use_when": "庆祝、标题装饰、强调",
+      "icon_path": "icons/ribbon.png"
+    },
+    {
+      "slug": "confetti",
+      "name": "彩纸",
+      "category": "生活装饰",
+      "sheet": "10-life-decor-lively",
+      "slot": "12",
+      "description": "星点和彩纸碎片",
+      "use_when": "庆祝、完成、轻装饰",
+      "icon_path": "icons/confetti.png"
+    },
+    {
+      "slug": "burst",
+      "name": "爆炸星",
+      "category": "生活装饰",
+      "sheet": "10-life-decor-lively",
+      "slot": "13",
+      "description": "漫画式强调星爆",
+      "use_when": "强调、惊喜、冲击",
+      "icon_path": "icons/burst.png"
+    },
+    {
+      "slug": "spiral",
+      "name": "螺旋",
+      "category": "生活装饰",
+      "sheet": "10-life-decor-lively",
+      "slot": "14",
+      "description": "松散旋涡线",
+      "use_when": "旋转、变化、趣味",
+      "icon_path": "icons/spiral.png"
+    },
+    {
+      "slug": "tape",
+      "name": "胶带",
+      "category": "生活装饰",
+      "sheet": "10-life-decor-lively",
+      "slot": "15",
+      "description": "交叉胶带条",
+      "use_when": "拼贴、固定、手账感",
+      "icon_path": "icons/tape.png"
+    },
+    {
+      "slug": "ink-splash",
+      "name": "飞溅",
+      "category": "生活装饰",
+      "sheet": "10-life-decor-lively",
+      "slot": "16",
+      "description": "受控像素飞溅和点",
+      "use_when": "活力、释放、背景装饰",
+      "icon_path": "icons/ink-splash.png"
+    }
+  ],
+  "categories": [
+    "内容文件",
+    "商业数据",
+    "媒体创作",
+    "导航控件",
+    "方向动作",
+    "时间地点",
+    "核心状态",
+    "沟通社交",
+    "生活装饰",
+    "科技安全"
+  ]
+}

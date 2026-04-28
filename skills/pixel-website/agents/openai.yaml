@@ -1,0 +1,6 @@
+interface:
+  display_name: "Pixel Website"
+  short_description: "Crisp pixel-art web redesigns"
+  default_prompt: "Use $pixel-website to restyle this website with a crisp, readable pixel-art visual system and bundled pixel icons."
+policy:
+  allow_implicit_invocation: true
